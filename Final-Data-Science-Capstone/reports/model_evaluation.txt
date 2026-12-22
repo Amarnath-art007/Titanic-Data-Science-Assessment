@@ -1,0 +1,22 @@
+Logistic Regression
+              precision    recall  f1-score   support
+
+           0       0.84      0.90      0.87      1035
+           1       0.65      0.52      0.58       374
+
+    accuracy                           0.80      1409
+   macro avg       0.75      0.71      0.72      1409
+weighted avg       0.79      0.80      0.79      1409
+
+
+Random Forest
+              precision    recall  f1-score   support
+
+           0       0.83      0.90      0.86      1035
+           1       0.63      0.48      0.54       374
+
+    accuracy                           0.79      1409
+   macro avg       0.73      0.69      0.70      1409
+weighted avg       0.77      0.79      0.78      1409
+
+Best Model: Logistic Regression
